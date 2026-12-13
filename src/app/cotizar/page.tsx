@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { BoardFootCalculator } from "@/components/BoardFootCalculator";
+import { Suspense } from "react";
 import { SITE } from "@/data/site";
+import { CotizarClient } from "@/components/CotizarClient";
 
 export const metadata: Metadata = {
   title: `Cotizar Madera y Calcular Pies Tablares (PT) | ${SITE.name}`,
@@ -8,13 +9,7 @@ export const metadata: Metadata = {
     "Calcula los pies tablares (PT) de tu lista de corte en Cachimbo, Huayruro, Tornillo y más, y envía tu cotización directa por WhatsApp a Maderera Freddy en Ate, Lima.",
 };
 
-interface CotizarPageProps {
-  searchParams: Promise<{ especie?: string }>;
-}
-
-export default async function CotizarPage({ searchParams }: CotizarPageProps) {
-  const params = await searchParams;
-
+export default function CotizarPage() {
   return (
     <div>
       <section className="border-b border-walnut-800 bg-industrial-grid py-14">
@@ -35,7 +30,9 @@ export default async function CotizarPage({ searchParams }: CotizarPageProps) {
 
       <section className="py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <BoardFootCalculator initialSpecies={params.especie} />
+          <Suspense fallback={null}>
+            <CotizarClient />
+          </Suspense>
         </div>
       </section>
     </div>
