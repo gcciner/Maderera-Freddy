@@ -73,25 +73,25 @@ export function Navbar() {
 
       {/* Main Navigation Bar */}
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6">
-        <Link href="/" className="group flex items-center gap-3.5">
+        <Link href="/" className="group flex min-w-0 items-center gap-2.5 sm:gap-3.5">
           {media.logoUrl ? (
-            <div className="flex h-14 items-center sm:h-16">
+            <div className="flex h-11 shrink-0 items-center sm:h-14 md:h-16">
               <img
                 src={media.logoUrl}
                 alt={SITE.name}
-                className="h-full w-auto max-w-[210px] object-contain"
+                className="h-full w-auto max-w-[140px] object-contain sm:max-w-[210px]"
               />
             </div>
           ) : (
-            <div className="flex h-12 w-12 items-center justify-center rounded-sm border border-timber/40 bg-gradient-to-br from-walnut-800 to-obsidian shadow-inner transition-colors group-hover:border-timber">
-              <Layers className="h-6 w-6 text-timber" />
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm border border-timber/40 bg-gradient-to-br from-walnut-800 to-obsidian shadow-inner transition-colors group-hover:border-timber sm:h-12 sm:w-12">
+              <Layers className="h-5 w-5 text-timber sm:h-6 sm:w-6" />
             </div>
           )}
-          <div className="leading-none">
-            <span className="block font-display text-2xl font-bold uppercase tracking-wider text-bone sm:text-3xl">
+          <div className="min-w-0 leading-none">
+            <span className="block truncate font-display text-xl font-bold uppercase tracking-wider text-bone sm:text-2xl md:text-3xl">
               Maderera <span className="text-timber">Freddy</span>
             </span>
-            <span className="block font-mono text-[10px] uppercase tracking-[0.22em] text-stone-muted">
+            <span className="block truncate font-mono text-[9px] uppercase tracking-[0.18em] text-stone-muted sm:text-[10px] sm:tracking-[0.22em]">
               Ate · Lima · Madera Habilitada
             </span>
           </div>

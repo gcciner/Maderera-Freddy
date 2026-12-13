@@ -88,20 +88,22 @@ export function NavidadCampaignBanner({
         className="pointer-events-none absolute inset-0 bg-wood-grain opacity-60"
       />
 
-      <div className="relative grid gap-8 lg:grid-cols-12 lg:items-center">
+      <div className="relative grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-8">
         <div className="lg:col-span-8">
-          <div className="inline-flex items-center gap-2 rounded-sm border border-[#e5a356]/40 bg-[#0e0b09]/75 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.22em] text-[#e5a356] backdrop-blur-sm">
-            <Sparkles className="h-3.5 w-3.5 text-[#f59e0b]" />
-            Campaña Navidad · Diciembre en {SITE.locationShort}
+          <div className="inline-flex max-w-full items-center gap-2 rounded-sm border border-[#e5a356]/40 bg-[#0e0b09]/75 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[#e5a356] backdrop-blur-sm sm:text-[11px] sm:tracking-[0.22em]">
+            <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#f59e0b]" />
+            <span className="truncate">
+              Campaña Navidad · Diciembre en {SITE.locationShort}
+            </span>
           </div>
 
-          <h2 className="mt-3.5 font-display text-3xl font-extrabold uppercase leading-[1.02] tracking-wide text-[#f5efe6] drop-shadow sm:mt-4 sm:text-5xl">
+          <h2 className="mt-3 font-display text-3xl font-extrabold uppercase leading-[1.02] tracking-wide text-[#f5efe6] drop-shadow sm:mt-4 sm:text-5xl">
             Cierra el año con{" "}
             <span className="text-[#e5a356]">precios especiales</span> en madera
             procesada
           </h2>
 
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#e6dcd1] drop-shadow-sm sm:text-base">
+          <p className="mt-2.5 max-w-2xl text-xs leading-relaxed text-[#e6dcd1] drop-shadow-sm sm:mt-3 sm:text-base">
             Aprovecha nuestra campaña navideña en{" "}
             <strong className="text-[#f5efe6]">Cachimbo</strong>,{" "}
             <strong className="text-[#f5efe6]">Huayruro</strong> y{" "}
@@ -110,21 +112,21 @@ export function NavidadCampaignBanner({
             carpinterías y remodelaciones en casa.
           </p>
 
-          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-xs text-[#f5efe6]/95">
+          <div className="mt-4 flex flex-col gap-1.5 text-xs text-[#f5efe6]/95 sm:mt-5 sm:flex-row sm:flex-wrap sm:gap-x-6 sm:gap-y-2">
             {[
               "Descuentos por volumen para carpinterías",
               "Stock listo para entrega inmediata en Ate",
               "Cotización preferencial por WhatsApp",
             ].map((perk) => (
               <span key={perk} className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-3.5 w-3.5 text-[#e5a356]" />
+                <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-[#e5a356]" />
                 {perk}
               </span>
             ))}
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 rounded-sm border border-white/15 bg-[#0e0b09]/80 p-5 backdrop-blur-md lg:col-span-4">
+        <div className="flex flex-col gap-3 rounded-sm border border-white/15 bg-[#0e0b09]/80 p-4 backdrop-blur-md sm:p-5 lg:col-span-4">
           <div className="flex items-center gap-2.5">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-[#8c3b2b] text-[#f5efe6]">
               <Gift className="h-5 w-5" />
@@ -161,7 +163,7 @@ export function NavidadCampaignBanner({
   if (previewMode) return content;
 
   return (
-    <section className="relative overflow-hidden border-b border-walnut-800 py-14">
+    <section className="relative overflow-hidden border-b border-walnut-800 py-8 sm:py-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">{content}</div>
     </section>
   );

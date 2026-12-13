@@ -62,10 +62,12 @@ export function HeroSection({
               opacity: opacityRatio,
             }}
           />
-          {placement === "full" && fadePct > 0 && (
+          {placement === "full" && (
             <div
               className="absolute inset-0 bg-obsidian"
-              style={{ opacity: Math.min(0.88, (fadePct / 100) * 0.85) }}
+              style={{
+                opacity: Math.max(0.35, Math.min(0.88, (fadePct / 100) * 0.85)),
+              }}
             />
           )}
         </div>
@@ -92,29 +94,25 @@ export function HeroSection({
       />
 
       <div
-        className={`relative mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:items-center ${
-          previewMode ? "py-10 lg:py-12" : "py-16 lg:py-24"
+        className={`relative mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:items-center lg:gap-12 ${
+          previewMode ? "py-8 lg:py-12" : "py-10 sm:py-16 lg:py-24"
         }`}
       >
         {/* Left copy */}
-        <div
-          className={`lg:col-span-7 ${
-            hasPhoto
-              ? "rounded-sm bg-obsidian/55 p-4 backdrop-blur-[2px] sm:p-6 lg:bg-transparent lg:p-0 lg:backdrop-blur-none"
-              : ""
-          }`}
-        >
-          <div className="inline-flex items-center gap-2 rounded-sm border border-timber/35 bg-walnut-900/90 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.2em] text-timber-light backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full bg-timber" />
-            Ate, Lima · Venta directa a carpinterías y clientes
+        <div className="lg:col-span-7">
+          <div className="inline-flex max-w-full items-center gap-2 rounded-sm border border-timber/35 bg-walnut-900/90 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-timber-light backdrop-blur-sm sm:text-[11px] sm:tracking-[0.2em]">
+            <span className="h-2 w-2 shrink-0 rounded-full bg-timber" />
+            <span className="truncate">
+              Ate, Lima · Venta directa a carpinterías y clientes
+            </span>
           </div>
 
-          <h1 className="mt-5 font-display text-4xl font-extrabold uppercase leading-[0.98] tracking-wide text-bone sm:mt-6 sm:text-6xl lg:text-7xl">
+          <h1 className="mt-4 font-display text-4xl font-extrabold uppercase leading-[0.98] tracking-wide text-bone sm:mt-6 sm:text-6xl lg:text-7xl">
             Madera procesada y{" "}
             <span className="text-timber">lista para llevar</span>
           </h1>
 
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-stone-warm sm:text-lg">
+          <p className="mt-3.5 max-w-2xl text-sm leading-relaxed text-stone-warm sm:mt-5 sm:text-lg">
             En <strong className="text-bone">Maderera Freddy</strong> encuentras
             madera ya aserrada, seca y cepillada en especies seleccionadas como{" "}
             <strong className="text-bone">Cachimbo</strong>,{" "}
@@ -124,14 +122,14 @@ export function HeroSection({
           </p>
 
           {/* CTAs */}
-          <div className="mt-8 flex flex-wrap items-center gap-3.5">
+          <div className="mt-6 flex flex-col gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
             <a
               href={buildWhatsAppUrl(
                 "Hola Maderera Freddy, quisiera cotizar madera procesada (Cachimbo, Huayruro, etc.)."
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-sm bg-timber px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-obsidian shadow-lg shadow-timber/20 transition-all hover:bg-timber-light"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-timber px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-obsidian shadow-lg shadow-timber/20 transition-all hover:bg-timber-light sm:w-auto"
             >
               Cotizar por WhatsApp
               <ArrowUpRight className="h-4 w-4" />
@@ -139,7 +137,7 @@ export function HeroSection({
 
             <a
               href="#cotizador"
-              className="inline-flex items-center gap-2 rounded-sm border border-walnut-700 bg-walnut-900/90 px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-bone backdrop-blur-sm transition-colors hover:border-timber/60 hover:text-timber-light"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-walnut-700 bg-walnut-900/90 px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-bone backdrop-blur-sm transition-colors hover:border-timber/60 hover:text-timber-light sm:w-auto"
             >
               <Calculator className="h-4 w-4 text-timber" />
               Calcular Pies Tablares
@@ -149,7 +147,7 @@ export function HeroSection({
               href={SITE.mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-2 py-2 text-xs font-medium text-stone-warm underline decoration-walnut-700 underline-offset-4 transition-colors hover:text-timber-light hover:decoration-timber"
+              className="inline-flex items-center justify-center gap-1.5 py-2 text-xs font-medium text-stone-warm underline decoration-walnut-700 underline-offset-4 transition-colors hover:text-timber-light hover:decoration-timber sm:justify-start sm:px-2"
             >
               <MapPin className="h-4 w-4 text-timber" />
               Cómo llegar (Ate)
@@ -157,29 +155,29 @@ export function HeroSection({
           </div>
 
           {/* Micro-stats */}
-          <div className="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-walnut-800/90 pt-6">
+          <div className="mt-7 grid max-w-xl grid-cols-3 gap-3 border-t border-walnut-800/90 pt-5 sm:mt-10 sm:gap-4 sm:pt-6">
             <div>
-              <span className="block font-mono text-2xl font-bold text-bone">
+              <span className="block font-mono text-xl font-bold text-bone sm:text-2xl">
                 8+
               </span>
-              <span className="text-xs text-stone-muted">
+              <span className="text-[11px] text-stone-muted sm:text-xs">
                 Especies nacionales
               </span>
             </div>
             <div>
-              <span className="block font-mono text-2xl font-bold text-timber-light">
+              <span className="block font-mono text-xl font-bold text-timber-light sm:text-2xl">
                 100%
               </span>
-              <span className="text-xs text-stone-muted">
-                Madera ya procesada
+              <span className="text-[11px] text-stone-muted sm:text-xs">
+                Madera procesada
               </span>
             </div>
             <div>
-              <span className="block font-mono text-2xl font-bold text-bone">
+              <span className="block font-mono text-xl font-bold text-bone sm:text-2xl">
                 Ate
               </span>
-              <span className="text-xs text-stone-muted">
-                Recojo rápido en Lima
+              <span className="text-[11px] text-stone-muted sm:text-xs">
+                Recojo rápido Lima
               </span>
             </div>
           </div>
@@ -187,7 +185,7 @@ export function HeroSection({
 
         {/* Right Architectural Wood Showcase Panel */}
         <div className="lg:col-span-5">
-          <div className="relative rounded-sm border border-walnut-700/80 bg-walnut-950/92 p-6 shadow-xl shadow-black/20 backdrop-blur-md">
+          <div className="relative rounded-sm border border-walnut-700/80 bg-walnut-950/92 p-4 shadow-xl shadow-black/20 backdrop-blur-md sm:p-6">
             {/* Top spec bar */}
             <div className="flex items-center justify-between border-b border-walnut-800 pb-4">
               <span className="font-mono text-[11px] uppercase tracking-widest text-timber">
@@ -229,18 +227,18 @@ export function HeroSection({
               ].map((plank) => (
                 <div
                   key={plank.name}
-                  className="group relative overflow-hidden rounded-sm border border-white/10 p-4 transition-transform hover:translate-x-1"
+                  className="group relative overflow-hidden rounded-sm border border-white/10 p-3.5 transition-transform hover:translate-x-1 sm:p-4"
                   style={{ background: plank.bg }}
                 >
                   <div className="bg-wood-grain absolute inset-0" />
-                  <div className="relative flex items-center justify-between gap-3">
+                  <div className="relative flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
                     <div>
-                      <p className="font-display text-xl font-bold uppercase tracking-wide text-[#f5efe6]">
+                      <p className="font-display text-lg font-bold uppercase tracking-wide text-[#f5efe6] sm:text-xl">
                         {plank.name}
                       </p>
                       <p className="text-xs text-[#f5efe6]/85">{plank.tag}</p>
                     </div>
-                    <span className="shrink-0 rounded-sm bg-[#0e0b09]/80 px-2.5 py-1 font-mono text-[11px] text-[#e5a356] backdrop-blur-sm">
+                    <span className="shrink-0 rounded-sm bg-[#0e0b09]/80 px-2.5 py-1 font-mono text-[10px] text-[#e5a356] backdrop-blur-sm sm:text-[11px]">
                       {plank.spec}
                     </span>
                   </div>
