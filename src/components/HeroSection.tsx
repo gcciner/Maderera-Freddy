@@ -31,14 +31,14 @@ export function HeroSection({
       ? "banner-mask-right"
       : placement === "left"
         ? "banner-mask-left"
-        : "";
+        : "banner-mask-full-mobile";
 
   const photoContainerClass =
     placement === "right"
-      ? "inset-x-0 top-0 h-72 md:inset-y-0 md:left-auto md:right-0 md:h-auto md:w-1/2"
+      ? "inset-x-0 top-0 h-[340px] sm:h-[420px] md:inset-y-0 md:left-auto md:right-0 md:h-auto md:w-1/2"
       : placement === "left"
-        ? "inset-x-0 top-0 h-72 md:inset-y-0 md:left-0 md:right-auto md:h-auto md:w-1/2"
-        : "inset-0 h-full w-full";
+        ? "inset-x-0 top-0 h-[340px] sm:h-[420px] md:inset-y-0 md:left-0 md:right-auto md:h-auto md:w-1/2"
+        : "inset-x-0 top-0 h-[360px] sm:h-[440px] md:inset-0 md:h-full md:w-full";
 
   return (
     <section

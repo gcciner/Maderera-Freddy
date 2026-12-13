@@ -119,19 +119,27 @@ body {
 
 /* Responsive directional photo masks for Hero & Campaign Banners */
 .banner-mask-right,
-.banner-mask-left {
+.banner-mask-left,
+.banner-mask-full-mobile {
   -webkit-mask-image: linear-gradient(
     to bottom,
     rgba(0, 0, 0, 1) 0%,
-    rgba(0, 0, 0, 0.55) 60%,
-    rgba(0, 0, 0, 0.12) 100%
+    rgba(0, 0, 0, 0.7) 58%,
+    rgba(0, 0, 0, 0) 100%
   );
   mask-image: linear-gradient(
     to bottom,
     rgba(0, 0, 0, 1) 0%,
-    rgba(0, 0, 0, 0.55) 60%,
-    rgba(0, 0, 0, 0.12) 100%
+    rgba(0, 0, 0, 0.7) 58%,
+    rgba(0, 0, 0, 0) 100%
   );
+}
+
+@media (min-width: 768px) {
+  .banner-mask-full-mobile {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
 }
 
 .hero-scrim-right,

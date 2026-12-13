@@ -37,7 +37,7 @@ export function NavidadFloatingBanner() {
   return (
     <aside
       aria-label="Campaña de Navidad Maderera Freddy"
-      className="animate-fly-in fixed bottom-20 left-3 right-3 z-40 overflow-hidden rounded-sm border border-[#e5a356]/55 bg-gradient-to-br from-[#2a120d] via-[#17110e] to-[#0f1a13] p-3 text-[#f5efe6] shadow-2xl shadow-black/75 sm:bottom-5 sm:left-5 sm:right-auto sm:z-50 sm:w-full sm:max-w-sm sm:p-4"
+      className="animate-fly-in fixed bottom-[88px] left-3 right-3 z-40 overflow-hidden rounded-sm border border-[#e5a356]/55 bg-gradient-to-br from-[#2a120d] via-[#17110e] to-[#0f1a13] p-3 text-[#f5efe6] shadow-2xl shadow-black/75 sm:bottom-5 sm:left-5 sm:right-auto sm:z-50 sm:w-full sm:max-w-sm sm:p-4"
     >
       {/* Top festive accent bar */}
       <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#b91c1c] via-[#e5a356] to-[#15803d]" />
