@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0e0b09;
+  --bg-walnut-950: #15110e;
+  --bg-walnut-900: #1d1713;
+  --bg-walnut-800: #2a211b;
+  --bg-walnut-700: #3c3027;
+  --accent-timber: #d48a3b;
+  --accent-timber-light: #e5a356;
+  --accent-timber-dark: #a66522;
+  --accent-huayruro: #8c3b2b;
+  --text-bone: #f5efe6;
+  --text-stone-warm: #b8aba0;
+  --text-stone-muted: #7f7267;
+  --grid-line: rgba(212, 138, 59, 0.055);
+}
+
+html.light {
+  --bg-obsidian: #f7f3ec;
+  --bg-walnut-950: #ffffff;
+  --bg-walnut-900: #f1eae0;
+  --bg-walnut-800: #e2d7c8;
+  --bg-walnut-700: #cbbba6;
+  --accent-timber: #b5661a;
+  --accent-timber-light: #965010;
+  --accent-timber-dark: #7d400a;
+  --accent-huayruro: #8c3b2b;
+  --text-bone: #1c1510;
+  --text-stone-warm: #52463d;
+  --text-stone-muted: #786a5e;
+  --grid-line: rgba(138, 86, 36, 0.08);
+}
+
+@theme inline {
+  --color-obsidian: var(--bg-obsidian);
+  --color-walnut-950: var(--bg-walnut-950);
+  --color-walnut-900: var(--bg-walnut-900);
+  --color-walnut-800: var(--bg-walnut-800);
+  --color-walnut-700: var(--bg-walnut-700);
+  --color-timber: var(--accent-timber);
+  --color-timber-light: var(--accent-timber-light);
+  --color-timber-dark: var(--accent-timber-dark);
+  --color-huayruro: var(--accent-huayruro);
+  --color-bone: var(--text-bone);
+  --color-stone-warm: var(--text-stone-warm);
+  --color-stone-muted: var(--text-stone-muted);
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-bone);
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-bone);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Architectural subtle wood grid backdrop */
+.bg-industrial-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Tactile wood grain linear striation */
+.bg-wood-grain {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.02) 0px,
+    rgba(255, 255, 255, 0.02) 2px,
+    transparent 2px,
+    transparent 11px
+  );
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-walnut-700);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-timber);
+}
+
+@keyframes flyInUpLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-24px, 28px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-fly-in {
+  animation: flyInUpLeft 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Responsive directional photo masks for Hero & Campaign Banners */
+.banner-mask-right,
+.banner-mask-left {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.55) 60%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.55) 60%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
+}
+
+.hero-scrim-right,
+.hero-scrim-left {
+  background: linear-gradient(
+    to top,
+    var(--bg-obsidian) 22%,
+    color-mix(in srgb, var(--bg-obsidian) 72%, transparent) 68%,
+    color-mix(in srgb, var(--bg-obsidian) 45%, transparent) 100%
+  );
+}
+
+@media (min-width: 768px) {
+  .banner-mask-right {
+    -webkit-mask-image: linear-gradient(
+      to left,
+      rgba(0, 0, 0, 1) var(--fade-stop, 35%),
+      rgba(0, 0, 0, 0) 100%
+    );
+    mask-image: linear-gradient(
+      to left,
+      rgba(0, 0, 0, 1) var(--fade-stop, 35%),
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+
+  .banner-mask-left {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 1) var(--fade-stop, 35%),
+      rgba(0, 0, 0, 0) 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 1) var(--fade-stop, 35%),
+      rgba(0, 0, 0, 0) 100%
+    );
+  }
+
+  .hero-scrim-right {
+    background: linear-gradient(
+      to right,
+      var(--bg-obsidian) 42%,
+      transparent 82%
+    );
+  }
+
+  .hero-scrim-left {
+    background: linear-gradient(
+      to left,
+      var(--bg-obsidian) 42%,
+      transparent 82%
+    );
+  }
+}

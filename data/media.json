@@ -1,0 +1,41 @@
+{
+  "logoUrl": "/uploads/logo-1797128629989.jpg",
+  "woodImages": {},
+  "gallery": [
+    {
+      "id": "gal-1797129544816",
+      "title": "CLIENTE RECOJO",
+      "category": "Stock en Tienda",
+      "imageUrl": "/uploads/gallery-1797129544810.jpg",
+      "createdAt": "2026-12-13T02:39:04.816Z"
+    },
+    {
+      "id": "gal-1797129510582",
+      "title": "LOTE NUEVO",
+      "category": "Stock en Tienda",
+      "imageUrl": "/uploads/gallery-1797129510574.jpg",
+      "createdAt": "2026-12-13T02:38:30.582Z"
+    },
+    {
+      "id": "gal-1797129489433",
+      "title": "Madera Lote",
+      "category": "Stock en Tienda",
+      "imageUrl": "/uploads/gallery-1797129489426.jpg",
+      "createdAt": "2026-12-13T02:38:09.433Z"
+    }
+  ],
+  "banner": {
+    "imageUrl": null,
+    "placement": "right",
+    "blur": 2,
+    "opacity": 75,
+    "fadeStrength": 65
+  },
+  "hero": {
+    "imageUrl": "/uploads/hero-1797129363493.png",
+    "placement": "full",
+    "blur": 3,
+    "opacity": 65,
+    "fadeStrength": 30
+  }
+}
