@@ -97,14 +97,16 @@ export function Footer() {
                   Calculadora de Pies Tablares (PT)
                 </Link>
               </li>
-              <li>
-                <Link
-                  href="/admin"
-                  className="transition-colors hover:text-timber-light"
-                >
-                  Subir Banner, Logo y Fotos
-                </Link>
-              </li>
+              {!process.env.NEXT_PUBLIC_BASE_PATH && (
+                <li>
+                  <Link
+                    href="/admin"
+                    className="transition-colors hover:text-timber-light"
+                  >
+                    Subir Banner, Logo y Fotos
+                  </Link>
+                </li>
+              )}
               <li>
                 <Link
                   href="/nosotros"

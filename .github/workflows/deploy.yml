@@ -30,8 +30,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Prepare static export (exclude local-only API routes)
-        run: rm -rf src/app/api
+      - name: Prepare static export (exclude local-only API and admin routes)
+        run: rm -rf src/app/api src/app/admin
 
       - name: Build static site for GitHub Pages
         env:
