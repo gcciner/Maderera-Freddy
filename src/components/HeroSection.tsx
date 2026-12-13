@@ -99,7 +99,7 @@ export function HeroSection({
         }`}
       >
         {/* Left copy */}
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <div className="inline-flex max-w-full items-center gap-2 rounded-sm border border-timber/35 bg-walnut-900/90 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-timber-light backdrop-blur-sm sm:text-[11px] sm:tracking-[0.2em]">
             <span className="h-2 w-2 shrink-0 rounded-full bg-timber" />
             <span className="truncate">
@@ -184,7 +184,7 @@ export function HeroSection({
         </div>
 
         {/* Right Architectural Wood Showcase Panel */}
-        <div className="lg:col-span-5">
+        <div className="min-w-0 lg:col-span-5">
           <div className="relative rounded-sm border border-walnut-700/80 bg-walnut-950/92 p-4 shadow-xl shadow-black/20 backdrop-blur-md sm:p-6">
             {/* Top spec bar */}
             <div className="flex items-center justify-between border-b border-walnut-800 pb-4">

@@ -34,18 +34,18 @@ export function WoodCatalogSection({ compact = false }: WoodCatalogSectionProps)
   const displayed = compact ? filtered.slice(0, 6) : filtered;
 
   return (
-    <section className="relative py-20">
+    <section className="relative py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         {/* Header + Filter bar */}
-        <div className="mb-10 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:mb-10 lg:flex-row lg:items-end lg:gap-6">
           <div className="max-w-2xl">
-            <span className="font-mono text-xs uppercase tracking-[0.25em] text-timber">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-timber sm:text-xs sm:tracking-[0.25em]">
               Catálogo de Especies · Madera Procesada
             </span>
-            <h2 className="mt-2 font-display text-4xl font-bold uppercase tracking-wide text-bone sm:text-5xl">
+            <h2 className="mt-2 font-display text-3xl font-bold uppercase tracking-wide text-bone sm:text-4xl lg:text-5xl">
               Madera lista para llevar a tu taller u obra
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-stone-warm sm:text-base">
+            <p className="mt-2.5 text-sm leading-relaxed text-stone-warm sm:mt-3 sm:text-base">
               Trabajamos especies peruanas seleccionadas —como{" "}
               <strong className="text-bone">Cachimbo</strong> y{" "}
               <strong className="text-bone">Huayruro</strong>— ya aserradas y
@@ -54,7 +54,7 @@ export function WoodCatalogSection({ compact = false }: WoodCatalogSectionProps)
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-1.5 sm:gap-2">
             {CATEGORIES.map((category) => {
               const active = selectedCategory === category;
               return (
@@ -62,7 +62,7 @@ export function WoodCatalogSection({ compact = false }: WoodCatalogSectionProps)
                   key={category}
                   type="button"
                   onClick={() => setSelectedCategory(category)}
-                  className={`rounded-sm border px-3.5 py-2 text-xs font-semibold uppercase tracking-wider transition-all ${
+                  className={`rounded-sm border px-2.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider transition-all sm:px-3.5 sm:py-2 sm:text-xs ${
                     active
                       ? "border-timber bg-timber text-obsidian"
                       : "border-walnut-700 bg-walnut-900/80 text-stone-warm hover:border-timber/50 hover:text-bone"
@@ -76,12 +76,12 @@ export function WoodCatalogSection({ compact = false }: WoodCatalogSectionProps)
         </div>
 
         {/* Grid */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
           {displayed.map((wood) => (
             <article
               key={wood.id}
               id={wood.id}
-              className="group flex flex-col justify-between rounded-sm border border-walnut-800 bg-walnut-950/90 p-5 transition-all hover:border-timber/50 hover:bg-walnut-900/80"
+              className="group flex min-w-0 flex-col justify-between rounded-sm border border-walnut-800 bg-walnut-950/90 p-4 transition-all hover:border-timber/50 hover:bg-walnut-900/80 sm:p-5"
             >
               <div>
                 <WoodSwatch

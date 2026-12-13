@@ -9,8 +9,8 @@ export function Footer() {
   const { media } = useMedia();
   return (
     <footer className="border-t border-walnut-800 bg-walnut-950 text-stone-warm">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto max-w-7xl px-4 pb-28 pt-10 sm:px-6 sm:py-14">
+        <div className="grid gap-8 sm:gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-3.5">

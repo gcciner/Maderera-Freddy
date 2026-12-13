@@ -49,7 +49,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-obsidian text-bone antialiased selection:bg-timber selection:text-obsidian">
         <MediaProvider>
           <Navbar />
-          <main>{children}</main>
+          <main className="overflow-x-clip">{children}</main>
           <Footer />
           <NavidadFloatingBanner />
           <WhatsAppFloat />

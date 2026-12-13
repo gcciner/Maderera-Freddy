@@ -33,14 +33,14 @@ export function GallerySection({ compact = false }: GallerySectionProps) {
   const displayed = compact ? filtered.slice(0, 6) : filtered;
 
   return (
-    <section className="py-20">
+    <section className="py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="mb-10 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="mb-8 flex flex-col justify-between gap-5 sm:mb-10 lg:flex-row lg:items-end lg:gap-6">
           <div className="max-w-2xl">
-            <span className="font-mono text-xs uppercase tracking-[0.25em] text-timber">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-timber sm:text-xs sm:tracking-[0.25em]">
               Galería Real · Maderera Freddy
             </span>
-            <h2 className="mt-2 font-display text-4xl font-bold uppercase tracking-wide text-bone sm:text-5xl">
+            <h2 className="mt-2 font-display text-3xl font-bold uppercase tracking-wide text-bone sm:text-4xl lg:text-5xl">
               Stock en tienda y trabajos con nuestra madera
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-stone-warm sm:text-base">

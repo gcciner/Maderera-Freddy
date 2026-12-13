@@ -89,7 +89,7 @@ export function NavidadCampaignBanner({
       />
 
       <div className="relative grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-8">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="inline-flex max-w-full items-center gap-2 rounded-sm border border-[#e5a356]/40 bg-[#0e0b09]/75 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[#e5a356] backdrop-blur-sm sm:text-[11px] sm:tracking-[0.22em]">
             <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#f59e0b]" />
             <span className="truncate">
@@ -126,7 +126,7 @@ export function NavidadCampaignBanner({
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 rounded-sm border border-white/15 bg-[#0e0b09]/80 p-4 backdrop-blur-md sm:p-5 lg:col-span-4">
+        <div className="flex min-w-0 flex-col gap-3 rounded-sm border border-white/15 bg-[#0e0b09]/80 p-4 backdrop-blur-md sm:p-5 lg:col-span-4">
           <div className="flex items-center gap-2.5">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-[#8c3b2b] text-[#f5efe6]">
               <Gift className="h-5 w-5" />

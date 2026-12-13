@@ -186,15 +186,15 @@ export function BoardFootCalculator({
   }
 
   return (
-    <div className="rounded-sm border border-walnut-700/80 bg-walnut-950/95 p-5 shadow-xl shadow-black/15 sm:p-8">
+    <div className="min-w-0 rounded-sm border border-walnut-700/80 bg-walnut-950/95 p-4 shadow-xl shadow-black/15 sm:p-8">
       {/* Header */}
-      <div className="flex flex-col justify-between gap-4 border-b border-walnut-800 pb-6 lg:flex-row lg:items-center">
-        <div>
-          <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-timber">
-            <Calculator className="h-4 w-4" />
+      <div className="flex flex-col justify-between gap-4 border-b border-walnut-800 pb-5 sm:pb-6 lg:flex-row lg:items-center">
+        <div className="min-w-0">
+          <div className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-timber sm:text-xs sm:tracking-[0.2em]">
+            <Calculator className="h-4 w-4 shrink-0" />
             Calculadora de Pies Tablares (PT)
           </div>
-          <h3 className="mt-1.5 font-display text-3xl font-bold uppercase tracking-wide text-bone">
+          <h3 className="mt-1.5 font-display text-2xl font-bold uppercase tracking-wide text-bone sm:text-3xl">
             Arma tu lista de corte y cotiza al instante
           </h3>
           <p className="mt-1 text-xs text-stone-warm sm:text-sm">
@@ -376,8 +376,8 @@ export function BoardFootCalculator({
       </button>
 
       {/* Client Info & Totals */}
-      <div className="mt-8 grid gap-6 border-t border-walnut-800 pt-6 lg:grid-cols-12">
-        <div className="grid gap-4 sm:grid-cols-3 lg:col-span-7">
+      <div className="mt-6 grid gap-5 border-t border-walnut-800 pt-5 sm:mt-8 sm:gap-6 sm:pt-6 lg:grid-cols-12">
+        <div className="grid min-w-0 gap-4 sm:grid-cols-3 lg:col-span-7">
           <div>
             <label className="mb-1.5 block font-mono text-[10px] uppercase tracking-wider text-stone-muted">
               Tu nombre o taller (opcional)
@@ -430,7 +430,7 @@ export function BoardFootCalculator({
         </div>
 
         {/* Summary & CTA */}
-        <div className="flex flex-col justify-between gap-4 rounded-sm border border-timber/30 bg-obsidian/90 p-5 lg:col-span-5">
+        <div className="flex min-w-0 flex-col justify-between gap-4 rounded-sm border border-timber/30 bg-obsidian/90 p-4 sm:p-5 lg:col-span-5">
           <div className="flex items-end justify-between">
             <div>
               <span className="block font-mono text-[10px] uppercase tracking-widest text-stone-muted">
