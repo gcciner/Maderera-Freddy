@@ -2,11 +2,13 @@
 
 import { useState } from "react";
 import { Send } from "lucide-react";
-import { WOOD_SPECIES, buildWhatsAppUrl } from "@/data/site";
+import { buildWhatsAppUrl } from "@/data/site";
+import { useMedia } from "./MediaContext";
 
 export function QuickContactForm() {
+  const { media } = useMedia();
   const [name, setName] = useState("");
-  const [species, setSpecies] = useState("Cachimbo");
+  const [species, setSpecies] = useState("");
   const [message, setMessage] = useState("");
 
   function handleSubmit(e: React.FormEvent) {
@@ -61,7 +63,8 @@ export function QuickContactForm() {
           onChange={(e) => setSpecies(e.target.value)}
           className="w-full rounded-sm border border-walnut-700 bg-obsidian px-3.5 py-2.5 text-sm text-bone focus:border-timber focus:outline-none"
         >
-          {WOOD_SPECIES.map((w) => (
+          <option value="">Selecciona una especie...</option>
+          {media.species.map((w) => (
             <option key={w.id} value={w.name}>
               {w.name}
             </option>

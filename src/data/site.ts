@@ -1,17 +1,21 @@
 export const SITE = {
   name: "Maderera Freddy",
   shortName: "MADERERA FREDDY",
-  tagline: "Madera procesada y lista para llevar",
+  tagline: "Aquí encontrarás madera secada al horno y con gran variedad y stock.",
   description:
-    "Tienda maderera en Ate, Lima. Venta directa de madera ya procesada, aserrada y cepillada (Cachimbo, Huayruro, Tornillo, Copaiba y más) lista para carpinterías, maestros de obra y clientes finales.",
+    "Maderera en Ate, Lima. Aquí encontrarás madera secada al horno y con gran variedad y stock: Cachimbo, Huayruro, Tornillo, Copaiba y más, lista para carpinterías, obras y clientes directos.",
   phoneDisplay: "995 337 403",
   phoneRaw: "51995337403",
-  locationShort: "Ate, Lima — Perú",
-  locationFull: "Distrito de Ate, Lima, Perú",
+  email: "madererafreddy@gmail.com",
+  locationShort: "Ate, Lima, Perú",
+  address: "Mz. S Lote 13, Parque Industrial El Asesor",
+  locationReference:
+    "Al frente de la fábrica Sibarita, a dos cuadras del Real Plaza Puruchuco",
+  locationFull: "Mz. S Lote 13, Parque Industrial El Asesor, Ate, Lima",
   mapsUrl: "https://maps.app.goo.gl/T5bRMZYj4dZrSUVh6",
   hours: {
-    weekdays: "Lunes a Viernes: 8:00 a.m. – 6:00 p.m.",
-    saturday: "Sábados: 8:00 a.m. – 2:00 p.m.",
+    weekdays: "Lunes a Viernes: 8:00 AM – 6:00 PM",
+    saturday: "Sábado: 8:00 AM – 4:00 PM",
   },
 } as const;
 
@@ -53,7 +57,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#A66A43",
     grainHex: "#6E3F23",
     summary:
-      "Madera muy trabajable, estable y de excelente relación calidad-precio. Favorita en carpinterías para marcos, puertas, mobiliario y acabados interiores.",
+      "Trabajable, estable y rendidora. Es la elección habitual en carpinterías para puertas, marcos, muebles y acabados interiores.",
     idealFor: ["Carpintería general", "Puertas y marcos", "Muebles y closets", "Listonería"],
     availableFormats: ['1" × 4"', '1" × 6"', '1.5" × 8"', '2" × 4"', '2" × 6"'],
     stockStatus: "Stock Permanente",
@@ -69,7 +73,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#8B3A26",
     grainHex: "#4E1D12",
     summary:
-      "Madera dura de tono rojizo intenso y veta distintiva. Sobresale por su resistencia mecánica y durabilidad en exteriores, escaleras y estructuras vistas.",
+      "Madera dura de tono rojizo y veta marcada. Responde con firmeza en exteriores, escaleras, pérgolas y estructuras vistas.",
     idealFor: ["Pérgolas y techos", "Escaleras y pasos", "Carrocerías", "Muebles rústicos"],
     availableFormats: ['1" × 6"', '2" × 4"', '2" × 6"', '3" × 3"', '4" × 4"'],
     stockStatus: "Stock Permanente",
@@ -85,7 +89,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#B57B45",
     grainHex: "#7A4C24",
     summary:
-      "El estándar de confianza en construcción y carpintería en Lima. Gran estabilidad dimensional, ideal para vigas, techos, marcos y mobiliario durable.",
+      "Referente en construcción y carpintería en Lima. Mantiene estabilidad dimensional en vigas, techos, marcos y mobiliario durable.",
     idealFor: ["Vigas y tijerales", "Techos sol y sombra", "Puertas y ventanas", "Muebles"],
     availableFormats: ['1" × 8"', '2" × 4"', '2" × 6"', '2" × 8"', '3" × 6"'],
     stockStatus: "Stock Permanente",
@@ -100,7 +104,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#9C5B38",
     grainHex: "#62331C",
     summary:
-      "De grano uniforme y tono cálido rojizo-dorado. Fácil de cepillar, lijar y barnizar; muy solicitada para carpintería de obra, machihembrados y muebles.",
+      "Grano uniforme y tono cálido rojizo. Se cepilla, lija y barniza con facilidad en carpintería de obra, machihembrados y muebles.",
     idealFor: ["Machihembrado", "Zócalos y molduras", "Muebles de interior", "Revestimientos"],
     availableFormats: ['1" × 4"', '1" × 6"', '1" × 8"', '2" × 4"'],
     stockStatus: "Stock Disponible",
@@ -115,7 +119,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#6E4229",
     grainHex: "#3C2113",
     summary:
-      "Una de las maderas más densas y resistentes del Perú. Soportan intemperie extrema, alto tránsito y grandes cargas estructurales.",
+      "Una de las maderas más densas del Perú. Soporta intemperie severa, alto tránsito y cargas estructurales exigentes.",
     idealFor: ["Columnas de pérgolas", "Decks y pisos exteriores", "Vigas madre", "Trabajo pesado"],
     availableFormats: ['2" × 6"', '3" × 3"', '4" × 4"', '4" × 6"'],
     stockStatus: "Stock Disponible",
@@ -130,7 +134,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#C79A63",
     grainHex: "#8C6538",
     summary:
-      "Madera clara, firme y de excelente acabado natural. Muy utilizada en listonería moderna, techos sol y sombra, pérgolas minimalistas y carpintería fina.",
+      "Madera clara, firme y de grano parejo. Funciona con precisión en listonería moderna, techos sol y sombra y carpintería fina.",
     idealFor: ["Listones sol y sombra", "Pérgolas claras", "Carpintería moderna", "Pisos"],
     availableFormats: ['1" × 3"', '1" × 4"', '2" × 4"', '2" × 6"'],
     stockStatus: "Stock Disponible",
@@ -145,7 +149,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#C9A67A",
     grainHex: "#96744C",
     summary:
-      "Madera liviana, clara y económica, ideal para embalajes, cajonería, estructuras temporales, bastidores y carpintería ligera.",
+      "Liviana, clara y económica. Rinde en embalajes, cajonería, parihuelas, bastidores y carpintería ligera.",
     idealFor: ["Embalajes y cajas", "Parihuelas", "Bastidores", "Carpintería ligera"],
     availableFormats: ['1" × 4"', '1" × 6"', '2" × 2"', '2" × 4"'],
     stockStatus: "Stock Permanente",
@@ -160,7 +164,7 @@ export const WOOD_SPECIES: WoodSpecies[] = [
     toneHex: "#B88B4A",
     grainHex: "#7A5826",
     summary:
-      "Apreciada por carpinteros por su docilidad al corte, aroma característico y acabado parejo en muebles, puertas y carpintería decorativa.",
+      "Dócil al corte, aromática y de acabado uniforme. Cumple con solvencia en muebles a medida, puertas interiores y molduras.",
     idealFor: ["Muebles a medida", "Puertas interiores", "Tallado y molduras", "Estanterías"],
     availableFormats: ['1" × 6"', '1" × 8"', '1.5" × 8"', '2" × 4"'],
     stockStatus: "A Pedido / Lote",
@@ -183,7 +187,7 @@ export const SOLUTIONS: SolutionItem[] = [
     tag: "VENTA DIRECTA A TALLERES",
     title: "Abastecimiento para Carpinterías",
     description:
-      "Madera ya procesada, escuadrada y cepillada lista para entrar directo a tu taller. Ahorra horas de habilitado y compra exactamente los pies tablares que necesitas.",
+      "Madera escuadrada y cepillada lista para entrar al banco de trabajo. Ahorra horas de habilitado y lleva los pies tablares exactos de tu pedido.",
     recommendedWoods: ["Cachimbo", "Tornillo", "Copaiba", "Mohena"],
     typicalPieces: [
       "Tablas cepilladas 1\" y 1.5\" listas para muebles y puertas",
@@ -198,7 +202,7 @@ export const SOLUTIONS: SolutionItem[] = [
     tag: "ARQUITECTURA Y EXTERIORES",
     title: "Techos, Pérgolas y Sol y Sombra",
     description:
-      "Te entregamos cada capa de tu techo o pérgola ya seleccionada y cepillada: columnas firmes, vigas madre, viguetas y listonería pareja para un acabado limpio.",
+      "Cada elemento de tu techo o pérgola sale seleccionado y cepillado: columnas firmes, vigas madre, viguetas y listonería pareja.",
     recommendedWoods: ["Huayruro", "Shihuahuaco", "Tornillo", "Capirona"],
     typicalPieces: [
       "Columnas y parantes de 4\" × 4\" y 4\" × 6\"",
@@ -213,7 +217,7 @@ export const SOLUTIONS: SolutionItem[] = [
     tag: "PROYECTOS PERSONALES Y REMODELACIÓN",
     title: "Clientes Finales y Proyectos en Casa",
     description:
-      "¿Estás haciendo una repisa, escalera, barra o remodelación? Te asesoramos qué especie conviene según tu presupuesto y te entregamos las piezas listas para instalar.",
+      "Para repisas, escaleras, barras o remodelaciones en casa. Elegimos contigo la especie que conviene a tu presupuesto y te entregamos las piezas listas para instalar.",
     recommendedWoods: ["Cachimbo", "Huayruro", "Capirona", "Tornillo"],
     typicalPieces: [
       "Pasos de escalera y tableros en Huayruro o Tornillo",
@@ -228,7 +232,7 @@ export const SOLUTIONS: SolutionItem[] = [
     tag: "OBRA Y LOGÍSTICA",
     title: "Construcción, Embalaje y Transporte",
     description:
-      "Abastecimiento ágil de cuartones, tablones y listonería para obra, parihuelas, cajas de embalaje y pisos o barandas de carrocería.",
+      "Cuartones, tablones y listonería en stock para obra, parihuelas, cajas de embalaje y trabajos de carga.",
     recommendedWoods: ["Huayruro", "Pashaco", "Tornillo", "Shihuahuaco"],
     typicalPieces: [
       "Tablones y cuartones estructurales de obra",
@@ -237,6 +241,21 @@ export const SOLUTIONS: SolutionItem[] = [
     ],
     whatsappPrompt:
       "Hola Maderera Freddy, quisiera cotizar madera para obra / embalaje / carrocería.",
+  },
+  {
+    id: "carrocerias-balsas",
+    tag: "TRANSPORTE PESADO Y FLUVIAL",
+    title: "Fabricación de Carrocerías y Balsas",
+    description:
+      "Madera secada al horno y seleccionada por su densidad, firmeza estructural y aguante frente a humedad e impactos en carrocerías de carga y balsas.",
+    recommendedWoods: ["Huayruro", "Shihuahuaco", "Tornillo", "Pashaco"],
+    typicalPieces: [
+      "Tablones y pisos de alta resistencia para carrocerías y furgones",
+      "Barandas, parantes y vigas escuadradas de gran durabilidad",
+      "Piezas seleccionadas y livianas o estructurales para balsas",
+    ],
+    whatsappPrompt:
+      "Hola Maderera Freddy, quisiera cotizar madera para fabricación de carrocerías y balsas.",
   },
 ];
 
@@ -264,18 +283,18 @@ export const PROCESS_STEPS = [
 export const FAQS = [
   {
     q: "¿Venden madera ya cepillada y lista para usar?",
-    a: "Sí. En Maderera Freddy nos especializamos en madera ya procesada (aserrada y cepillada), lista para que carpinteros y clientes particulares la trabajen o instalen de inmediato.",
+    a: "Sí. Vendemos madera secada al horno, aserrada y cepillada. Carpinteros y clientes particulares la llevan lista para armar o instalar.",
   },
   {
     q: "¿Cuál es la diferencia entre Cachimbo y Huayruro?",
-    a: "El Cachimbo es una madera versátil, estable y muy fácil de trabajar para muebles, puertas y carpintería interior. El Huayruro es más duro y pesado, de tono rojizo intenso, ideal para exteriores, pérgolas, escaleras y trabajos que exigen mayor resistencia.",
+    a: "El Cachimbo es estable y fácil de trabajar en muebles, puertas y carpintería interior. El Huayruro es más duro y pesado, de tono rojizo, hecho para exteriores, pérgolas, escaleras y cargas altas.",
   },
   {
     q: "¿Venden por unidad o solo al por mayor?",
-    a: "Atendemos ambos: desde clientes que necesitan pocas piezas para un proyecto en casa hasta carpinterías y obras que requieren pedidos por volumen.",
+    a: "Vendemos en ambas modalidades: piezas sueltas para proyectos en casa y lotes por volumen para carpinterías y obras.",
   },
   {
     q: "¿Cómo se calculan los pies tablares (PT)?",
-    a: "La fórmula estándar en el Perú es: (Espesor en pulgadas × Ancho en pulgadas × Largo en pies) ÷ 12. Puedes calcularlo al instante en nuestra sección Cotizar y enviarnos la lista directa a WhatsApp.",
+    a: "La fórmula en el Perú es: (Espesor en pulgadas × Ancho en pulgadas × Largo en pies) ÷ 12. Calcúlalo en nuestra sección Cotizar y envía tu lista directo a WhatsApp.",
   },
 ];

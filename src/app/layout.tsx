@@ -8,7 +8,7 @@ import { MediaProvider } from "@/components/MediaContext";
 import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: `${SITE.name} | Madera Procesada en Ate, Lima — Cachimbo, Huayruro y más`,
+  title: `${SITE.name} | Madera Secada al Horno en Ate, Lima`,
   description: SITE.description,
   keywords: [
     "Maderera Freddy",
@@ -28,11 +28,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" suppressHydrationWarning>
+    <html lang="es" className="light" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('maderera-freddy-theme');if(t==='light'){document.documentElement.classList.add('light');}}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('maderera-freddy-theme');if(t==='dark'){document.documentElement.classList.remove('light');}else{document.documentElement.classList.add('light');}}catch(e){}})();`,
           }}
         />
         <link rel="preconnect" href="https://fonts.googleapis.com" />

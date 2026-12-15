@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { MapPin, Phone, Clock, ArrowUpRight, Layers } from "lucide-react";
-import { SITE, WOOD_SPECIES, buildWhatsAppUrl } from "@/data/site";
+import { MapPin, Phone, Clock, ArrowUpRight, Layers, Mail } from "lucide-react";
+import { SITE, buildWhatsAppUrl } from "@/data/site";
 import { useMedia } from "./MediaContext";
 
 export function Footer() {
@@ -37,9 +37,9 @@ export function Footer() {
               </div>
             </div>
             <p className="text-sm leading-relaxed text-stone-warm">
-              Tienda especializada en venta directa de madera ya procesada,
-              aserrada y cepillada. Lista para carpinterías, maestros de obra y
-              proyectos particulares.
+              Aquí encontrarás madera secada al horno y con gran variedad y
+              stock. Venta directa en Ate para carpinterías, obras y clientes
+              particulares.
             </p>
             <a
               href={buildWhatsAppUrl(
@@ -97,16 +97,6 @@ export function Footer() {
                   Calculadora de Pies Tablares (PT)
                 </Link>
               </li>
-              {!process.env.NEXT_PUBLIC_BASE_PATH && (
-                <li>
-                  <Link
-                    href="/admin"
-                    className="transition-colors hover:text-timber-light"
-                  >
-                    Subir Banner, Logo y Fotos
-                  </Link>
-                </li>
-              )}
               <li>
                 <Link
                   href="/nosotros"
@@ -132,7 +122,7 @@ export function Footer() {
               Especies Principales
             </h3>
             <ul className="grid grid-cols-2 gap-2 text-sm">
-              {WOOD_SPECIES.map((wood) => (
+              {media.species.map((wood) => (
                 <li key={wood.id}>
                   <Link
                     href={`/maderas#${wood.id}`}
@@ -158,12 +148,15 @@ export function Footer() {
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-timber" />
                 <div>
-                  <p className="text-bone">{SITE.locationFull}</p>
+                  <p className="font-medium text-bone">{SITE.address}</p>
+                  <p className="mt-0.5 text-xs text-stone-warm">
+                    {SITE.locationReference}
+                  </p>
                   <a
                     href={SITE.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-0.5 inline-flex items-center gap-1 text-xs text-timber-light underline underline-offset-4 hover:text-timber"
+                    className="mt-1 inline-flex items-center gap-1 text-xs text-timber-light underline underline-offset-4 hover:text-timber"
                   >
                     Abrir en Google Maps
                     <ArrowUpRight className="h-3 w-3" />
@@ -179,11 +172,21 @@ export function Footer() {
                   +51 {SITE.phoneDisplay}
                 </a>
               </li>
+              <li className="flex items-center gap-2.5">
+                <Mail className="h-4 w-4 shrink-0 text-timber" />
+                <a
+                  href={`mailto:${SITE.email}`}
+                  className="break-all text-xs text-bone transition-colors hover:text-timber-light"
+                >
+                  {SITE.email}
+                </a>
+              </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-timber" />
                 <div className="space-y-0.5 text-xs text-stone-warm">
-                  <p>{SITE.hours.weekdays}</p>
-                  <p>{SITE.hours.saturday}</p>
+                  <p>{media.hours.weekdays}</p>
+                  <p>{media.hours.saturday}</p>
+                  {media.hours.sunday && <p>{media.hours.sunday}</p>}
                 </div>
               </li>
             </ul>

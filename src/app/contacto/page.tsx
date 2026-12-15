@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { MapPin, Phone, Clock, ArrowUpRight, Navigation } from "lucide-react";
+import { MapPin, Phone, Clock, ArrowUpRight, Navigation, Mail } from "lucide-react";
 import { SITE, buildWhatsAppUrl } from "@/data/site";
 import { QuickContactForm } from "@/components/QuickContactForm";
+import { LiveHoursText } from "@/components/LiveHoursText";
 
 export const metadata: Metadata = {
   title: `Contacto y Ubicación en Ate, Lima | ${SITE.name}`,
@@ -64,12 +65,20 @@ export default function ContactoPage() {
                 <span className="mt-3 block font-mono text-[10px] uppercase tracking-widest text-stone-muted">
                   Horarios de atención
                 </span>
-                <p className="mt-1 text-xs leading-relaxed text-bone">
-                  {SITE.hours.weekdays}
-                </p>
-                <p className="mt-0.5 text-xs leading-relaxed text-stone-warm">
-                  {SITE.hours.saturday}
-                </p>
+                <LiveHoursText className="mt-1 space-y-0.5 text-xs leading-relaxed text-bone" />
+              </div>
+
+              <div className="rounded-sm border border-walnut-800 bg-walnut-950 p-5 sm:col-span-2">
+                <Mail className="h-5 w-5 text-timber" />
+                <span className="mt-3 block font-mono text-[10px] uppercase tracking-widest text-stone-muted">
+                  Correo electrónico
+                </span>
+                <a
+                  href={`mailto:${SITE.email}`}
+                  className="mt-1 block break-all font-mono text-sm font-bold text-bone hover:text-timber-light sm:text-base"
+                >
+                  {SITE.email}
+                </a>
               </div>
             </div>
 
@@ -85,11 +94,14 @@ export default function ContactoPage() {
                       Punto de Venta · Lima Este
                     </span>
                     <h2 className="mt-1 font-display text-2xl font-bold uppercase tracking-wide text-bone">
-                      Maderera Freddy — Ate, Lima
+                      {SITE.address}
                     </h2>
-                    <p className="mt-1.5 text-sm text-stone-warm">
-                      Haz clic abajo para abrir la ruta exacta en Google Maps y
-                      llegar directo a nuestra tienda de madera procesada.
+                    <p className="mt-1.5 text-sm font-medium text-timber-light">
+                      Referencia: {SITE.locationReference}
+                    </p>
+                    <p className="mt-1.5 text-xs text-stone-warm">
+                      Abre la ruta en Google Maps y llega directo a nuestra
+                      tienda en Ate.
                     </p>
                   </div>
                 </div>

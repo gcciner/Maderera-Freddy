@@ -20,8 +20,8 @@ export default function GaleriaPage() {
             Galería de Maderera Freddy
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-warm sm:text-base">
-            Revisa fotos de nuestras maderas ya procesadas, lotes disponibles en
-            tienda y proyectos terminados por carpinteros y clientes.
+            Lotes disponibles en tienda, madera cepillada y trabajos terminados
+            por carpinteros y clientes en Lima.
           </p>
         </div>
       </section>

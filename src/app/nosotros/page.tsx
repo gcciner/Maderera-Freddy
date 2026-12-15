@@ -21,12 +21,12 @@ export default function NosotrosPage() {
             Maderera Freddy
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-warm sm:text-base">
-            Nacimos con una idea clara: ofrecer{" "}
+            Vendemos{" "}
             <strong className="text-bone">
-              madera ya procesada, bien seleccionada y lista para trabajar
+              madera secada al horno, seleccionada y lista para trabajar
             </strong>
-            , evitando tiempos muertos para carpinteros, maestros de obra y
-            clientes que buscan calidad real desde la primera pieza.
+            . Carpinteros, maestros de obra y clientes particulares encuentran
+            variedad, stock real y piezas parejas desde el primer corte.
           </p>
         </div>
       </section>
@@ -38,20 +38,18 @@ export default function NosotrosPage() {
               Madera procesada lista para el taller y el cliente final
             </h2>
             <p className="text-sm leading-relaxed text-stone-warm sm:text-base">
-              A diferencia de los almacenes que solo despachan madera en bruto
-              por camiones, en <strong className="text-bone">Maderera Freddy</strong>{" "}
-              trabajamos como una tienda maderera ágil en{" "}
-              <strong className="text-bone">Ate, Lima</strong>: nuestras piezas
+              En <strong className="text-bone">Maderera Freddy</strong>{" "}
+              trabajamos con venta directa en{" "}
+              <strong className="text-bone">Ate, Lima</strong>. Nuestras piezas
               de <strong className="text-bone">Cachimbo</strong>,{" "}
-              <strong className="text-bone">Huayruro</strong>, Tornillo, Copaiba
-              y más ya están procesadas para que llegues, revises la veta y te
-              lleves exactamente lo que tu proyecto necesita.
+              <strong className="text-bone">Huayruro</strong>, Tornillo y
+              Copaiba salen secadas al horno y procesadas. Llegas, revisas la
+              veta y llevas lo que exige tu obra.
             </p>
             <p className="text-sm leading-relaxed text-stone-warm sm:text-base">
-              Tanto si eres un carpintero que necesita stock constante y
-              escuadrías parejas para cumplir entregas, como si eres un cliente
-              particular armando una pérgola, escalera o mueble en casa, te
-              atendemos con trato directo y precios claros por pie tablar.
+              Abastecemos carpinterías que necesitan stock constante y
+              escuadrías firmes. También atendemos a quien construye una pérgola,
+              una escalera o un mueble en casa, con precio claro por pie tablar.
             </p>
 
             <div className="grid gap-4 pt-4 sm:grid-cols-2">

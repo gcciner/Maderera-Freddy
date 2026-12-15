@@ -7,7 +7,13 @@ import {
   useEffect,
   useState,
 } from "react";
-import type { BannerConfig, MediaConfig } from "@/lib/mediaStore";
+import type {
+  BannerConfig,
+  BusinessHours,
+  MediaConfig,
+  PromotionalCampaign,
+} from "@/lib/mediaStore";
+import { SITE, WOOD_SPECIES, type WoodSpecies } from "@/data/site";
 import staticMediaJson from "../../data/media.json";
 
 interface MediaContextValue {
@@ -18,6 +24,32 @@ interface MediaContextValue {
 }
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+const FALLBACK_CAMPAIGNS: PromotionalCampaign[] = [
+  {
+    id: "camp-fin-de-ano",
+    badge: "Campaña de Fin de Año · Ate, Lima",
+    title: "Cierra el año con precios especiales y reclama tu regalo",
+    description:
+      "Precios especiales en Cachimbo, Huayruro, Tornillo y otras especies secadas al horno. Stock listo en Ate para cierres de obra, talleres y remodelaciones.",
+    perks: [
+      "Precios especiales por fin de año y compras por volumen",
+      "Reclama tu regalo por tu compra en tienda o WhatsApp",
+      "Gran variedad y stock secado al horno listo en Ate",
+    ],
+    ctaLabel: "Reclamar Promo y Regalo",
+    ctaNote: "Hasta agotar stock",
+    whatsappMessage:
+      "Hola Maderera Freddy, quiero aprovechar la campaña de fin de año con precios especiales y reclamar mi regalo.",
+    active: true,
+    createdAt: "2026-12-01T00:00:00.000Z",
+  },
+];
+
+const FALLBACK_HOURS: BusinessHours = {
+  weekdays: SITE.hours.weekdays,
+  saturday: SITE.hours.saturday,
+};
 
 function withBasePath(url: string | null | undefined): string | null {
   if (!url) return null;
@@ -56,6 +88,24 @@ function normalizeMedia(raw: Partial<MediaConfig>): MediaConfig {
     }
   }
 
+  const campaigns: PromotionalCampaign[] = Array.isArray(raw.campaigns)
+    ? raw.campaigns
+    : FALLBACK_CAMPAIGNS;
+
+  const hours: BusinessHours =
+    raw.hours && typeof raw.hours === "object"
+      ? {
+          weekdays: raw.hours.weekdays || FALLBACK_HOURS.weekdays,
+          saturday: raw.hours.saturday || FALLBACK_HOURS.saturday,
+          ...(raw.hours.sunday ? { sunday: raw.hours.sunday } : {}),
+        }
+      : FALLBACK_HOURS;
+
+  const species: WoodSpecies[] =
+    Array.isArray(raw.species) && raw.species.length > 0
+      ? raw.species
+      : WOOD_SPECIES;
+
   return {
     logoUrl: withBasePath(typeof raw.logoUrl === "string" ? raw.logoUrl : null),
     woodImages,
@@ -79,6 +129,9 @@ function normalizeMedia(raw: Partial<MediaConfig>): MediaConfig {
       opacity: 55,
       fadeStrength: 70,
     }),
+    campaigns,
+    hours,
+    species,
   };
 }
 

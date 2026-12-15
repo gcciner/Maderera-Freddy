@@ -1,7 +1,10 @@
 import {
   ArrowUpRight,
+  Calculator,
   CheckCircle2,
+  Clock,
   MapPin,
+  Mail,
   Hammer,
   Truck,
   ShieldCheck,
@@ -20,6 +23,7 @@ import { BoardFootCalculator } from "@/components/BoardFootCalculator";
 import { GallerySection } from "@/components/GallerySection";
 import { NavidadCampaignBanner } from "@/components/NavidadCampaignBanner";
 import { HeroSection } from "@/components/HeroSection";
+import { LiveHoursText } from "@/components/LiveHoursText";
 
 export default function HomePage() {
   return (
@@ -33,23 +37,23 @@ export default function HomePage() {
           {[
             {
               icon: Layers,
-              title: "Madera Ya Procesada",
-              desc: "Tablas, listones y cuartones aserrados y cepillados listos para trabajar.",
+              title: "Madera Secada al Horno",
+              desc: "Tablas, listones y cuartones aserrados y cepillados, listos para el taller.",
             },
             {
               icon: Hammer,
               title: "Carpinterías y Clientes",
-              desc: "Atendemos desde compras puntuales para el hogar hasta lotes para taller.",
+              desc: "Despachamos piezas sueltas para el hogar y lotes completos para taller u obra.",
             },
             {
               icon: ShieldCheck,
-              title: "Especies Seleccionadas",
-              desc: "Cachimbo, Huayruro, Tornillo, Copaiba, Shihuahuaco y Capirona.",
+              title: "Variedad y Stock",
+              desc: "Cachimbo, Huayruro, Tornillo, Copaiba, Shihuahuaco y Capirona en tienda.",
             },
             {
               icon: Truck,
               title: "Recojo en Ate o Envío",
-              desc: "Ubicación estratégica en Ate, Lima, con carga ágil y despacho coordinado.",
+              desc: "Carga directa en nuestro local de Ate o transporte coordinado en Lima.",
             },
           ].map((item) => (
             <div key={item.title} className="flex min-w-0 items-start gap-3.5 py-4 sm:py-6 lg:px-6 first:lg:pl-0 last:lg:pr-0">
@@ -86,9 +90,9 @@ export default function HomePage() {
               Pensado para carpinteros, obras y clientes finales
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-stone-warm sm:text-base">
-              Si ya tienes tu lista de corte o recién estás definiendo qué
-              madera usar, te entregamos las piezas procesadas adecuadas para tu
-              proyecto.
+              Trae tu lista de corte o define la especie con nosotros. Salen
+              piezas secadas al horno y escuadradas para el trabajo que vas a
+              ejecutar.
             </p>
           </div>
 
@@ -149,35 +153,88 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* HOW IT WORKS (3-STEP INDUSTRIAL PROCESS) */}
-      <section className="py-12 sm:py-16 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <div className="mb-8 text-center sm:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-timber sm:text-xs sm:tracking-[0.25em]">
+      {/* HOW IT WORKS (3-STEP FEATURED PURCHASE FLOW) */}
+      <section className="relative overflow-hidden border-y border-timber/35 bg-gradient-to-b from-walnut-900/95 via-obsidian to-walnut-950 py-16 sm:py-24 lg:py-28">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-timber/12 blur-[130px]"
+        />
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
+          <div className="mx-auto mb-12 max-w-3xl text-center sm:mb-16">
+            <span className="inline-flex items-center gap-2 rounded-sm border border-timber/40 bg-timber/10 px-3.5 py-1.5 font-mono text-xs font-semibold uppercase tracking-[0.25em] text-timber-light">
               Compra sin complicaciones
             </span>
-            <h2 className="mt-2 font-display text-3xl font-bold uppercase tracking-wide text-bone sm:text-4xl lg:text-5xl">
-              Así compras en Maderera Freddy
+            <h2 className="mt-4 font-display text-4xl font-extrabold uppercase leading-[0.98] tracking-wide text-bone sm:text-5xl lg:text-6xl">
+              Así compras en{" "}
+              <span className="text-timber">Maderera Freddy</span>
             </h2>
+            <p className="mt-3 text-sm leading-relaxed text-stone-warm sm:text-base">
+              Tres pasos claros para llevar madera secada al horno directo a tu
+              taller u obra.
+            </p>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-3">
-            {PROCESS_STEPS.map((item) => (
-              <div
-                key={item.step}
-                className="relative rounded-sm border border-walnut-800 bg-walnut-950/90 p-6"
-              >
-                <span className="font-mono text-4xl font-bold text-timber/30">
-                  {item.step}
-                </span>
-                <h3 className="mt-3 font-display text-2xl font-bold uppercase tracking-wide text-bone">
-                  {item.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-stone-warm">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+          <div className="relative grid gap-6 md:grid-cols-3 lg:gap-8">
+            {/* Desktop connecting track */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute left-[16%] right-[16%] top-12 hidden h-px bg-gradient-to-r from-timber/20 via-timber/70 to-timber/20 md:block"
+            />
+
+            {PROCESS_STEPS.map((item, idx) => {
+              const StepIcon =
+                idx === 0 ? Calculator : idx === 1 ? Layers : Truck;
+              return (
+                <div
+                  key={item.step}
+                  className="group relative flex flex-col justify-between rounded-sm border border-timber/30 bg-walnut-950/95 p-7 shadow-xl shadow-black/25 transition-all hover:-translate-y-1 hover:border-timber/70 sm:p-8"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-4">
+                      <div className="flex h-14 w-14 items-center justify-center rounded-sm border border-timber/50 bg-timber text-obsidian shadow-lg shadow-timber/20">
+                        <StepIcon className="h-6 w-6" />
+                      </div>
+                      <span className="font-mono text-5xl font-extrabold leading-none text-timber/35 transition-colors group-hover:text-timber/60">
+                        {item.step}
+                      </span>
+                    </div>
+
+                    <h3 className="mt-6 font-display text-2xl font-extrabold uppercase leading-tight tracking-wide text-bone sm:text-3xl">
+                      {item.title}
+                    </h3>
+                    <p className="mt-3 text-sm leading-relaxed text-stone-warm sm:text-base">
+                      {item.description}
+                    </p>
+                  </div>
+
+                  <div className="mt-6 flex items-center gap-2 border-t border-walnut-800/90 pt-4 font-mono text-[11px] uppercase tracking-widest text-timber-light">
+                    <span className="h-2 w-2 rounded-full bg-timber" />
+                    Paso {item.step} de 03
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:mt-12 sm:flex-row">
+            <a
+              href="#cotizador"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-timber px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-obsidian shadow-lg shadow-timber/20 transition-colors hover:bg-timber-light sm:w-auto"
+            >
+              <Calculator className="h-4 w-4" />
+              Empezar cotización ahora
+            </a>
+            <a
+              href={buildWhatsAppUrl(
+                "Hola Maderera Freddy, quiero enviar mi lista de corte para cotizar."
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-timber/45 bg-walnut-900/90 px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-bone transition-colors hover:border-timber hover:text-timber-light sm:w-auto"
+            >
+              Enviar lista por WhatsApp
+              <ArrowUpRight className="h-4 w-4" />
+            </a>
           </div>
         </div>
       </section>
@@ -234,20 +291,18 @@ export default function HomePage() {
                 Tienda en Ate, Lima
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-stone-warm">
-                Ven a revisar la veta, humedad y escuadría de nuestra madera
-                procesada directamente en tienda, o coordina tu pedido por
-                WhatsApp para recojo inmediato.
+                Revisa la veta, la humedad y la escuadría en persona dentro de
+                nuestra tienda, o confirma tu pedido por WhatsApp para retiro
+                rápido.
               </p>
 
               <div className="mt-6 space-y-3 border-y border-walnut-800 py-5 text-sm">
                 <div className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-timber" />
                   <div>
-                    <p className="font-semibold text-bone">
-                      {SITE.locationFull}
-                    </p>
-                    <p className="text-xs text-stone-muted">
-                      Acceso directo para carga de camionetas y talleres
+                    <p className="font-semibold text-bone">{SITE.address}</p>
+                    <p className="mt-0.5 text-xs text-stone-warm">
+                      {SITE.locationReference}
                     </p>
                   </div>
                 </div>
@@ -257,9 +312,18 @@ export default function HomePage() {
                     +51 {SITE.phoneDisplay}
                   </span>
                 </div>
-                <div className="pl-7 text-xs text-stone-warm">
-                  <p>{SITE.hours.weekdays}</p>
-                  <p>{SITE.hours.saturday}</p>
+                <div className="flex items-center gap-3">
+                  <Mail className="h-4 w-4 shrink-0 text-timber" />
+                  <a
+                    href={`mailto:${SITE.email}`}
+                    className="break-all text-xs font-medium text-bone hover:text-timber-light"
+                  >
+                    {SITE.email}
+                  </a>
+                </div>
+                <div className="flex items-start gap-3">
+                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-timber" />
+                  <LiveHoursText className="space-y-0.5 text-xs text-stone-warm" />
                 </div>
               </div>
 

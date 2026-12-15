@@ -26,3 +26,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local-only admin panel & API routes (never commit)
+/src/app/admin/
+/src/components/admin/
+/src/app/api/

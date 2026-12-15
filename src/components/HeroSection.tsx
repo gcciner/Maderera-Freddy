@@ -112,13 +112,14 @@ export function HeroSection({
             <span className="text-timber">lista para llevar</span>
           </h1>
 
-          <p className="mt-3.5 max-w-2xl text-sm leading-relaxed text-stone-warm sm:mt-5 sm:text-lg">
-            En <strong className="text-bone">Maderera Freddy</strong> encuentras
-            madera ya aserrada, seca y cepillada en especies seleccionadas como{" "}
+          <p className="mt-3.5 max-w-2xl text-base font-medium leading-relaxed text-bone sm:mt-5 sm:text-xl">
+            Aquí encontrarás madera secada al horno y con gran variedad y stock.
+          </p>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone-warm sm:text-base">
             <strong className="text-bone">Cachimbo</strong>,{" "}
-            <strong className="text-bone">Huayruro</strong>, Tornillo y Copaiba.
-            Abastecemos talleres de carpintería, maestros de obra y proyectos
-            particulares sin demoras.
+            <strong className="text-bone">Huayruro</strong>, Tornillo y Copaiba
+            ya aserrados y cepillados. Despachamos a carpinterías, obras y
+            clientes directos desde Ate.
           </p>
 
           {/* CTAs */}
@@ -158,10 +159,10 @@ export function HeroSection({
           <div className="mt-7 grid max-w-xl grid-cols-3 gap-3 border-t border-walnut-800/90 pt-5 sm:mt-10 sm:gap-4 sm:pt-6">
             <div>
               <span className="block font-mono text-xl font-bold text-bone sm:text-2xl">
-                8+
+                {media.species.length}+
               </span>
               <span className="text-[11px] text-stone-muted sm:text-xs">
-                Especies nacionales
+                Especies en stock
               </span>
             </div>
             <div>

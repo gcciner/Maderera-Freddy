@@ -20,9 +20,8 @@ export default function MaderasPage() {
             Catálogo de Maderas Procesadas
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-warm sm:text-base">
-            Madera aserrada y cepillada lista para carpinterías y clientes
-            particulares. Filtra por aplicación y cotiza la especie exacta que
-            necesitas por WhatsApp.
+            Madera secada al horno, aserrada y cepillada. Filtra por uso y
+            cotiza la especie exacta por WhatsApp.
           </p>
         </div>
       </section>

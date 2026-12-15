@@ -44,8 +44,8 @@ export function GallerySection({ compact = false }: GallerySectionProps) {
               Stock en tienda y trabajos con nuestra madera
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-stone-warm sm:text-base">
-              Conoce la calidad de nuestras piezas procesadas, lotes recién
-              llegados a Ate y proyectos terminados por clientes y carpinterías.
+              Piezas procesadas, lotes recién llegados a nuestro local en Ate y
+              trabajos terminados por carpinteros y clientes.
             </p>
           </div>
 

@@ -1,5 +1,5 @@
 {
-  "logoUrl": "/uploads/logo-1797128629989.jpg",
+  "logoUrl": "/uploads/logo-1797309353974.webp",
   "woodImages": {},
   "gallery": [
     {
@@ -37,5 +37,289 @@
     "blur": 3,
     "opacity": 65,
     "fadeStrength": 30
-  }
+  },
+  "campaigns": [
+    {
+      "id": "camp-fin-de-ano",
+      "badge": "Campaña de Fin de Año · Ate, Lima",
+      "title": "Cierra el año con precios especiales y reclama tu regalo",
+      "description": "Precios especiales en Cachimbo, Huayruro, Tornillo y otras especies secadas al horno. Stock listo en Ate para cierres de obra, talleres y remodelaciones.",
+      "perks": [
+        "Precios especiales por fin de año y compras por volumen",
+        "Reclama tu regalo por tu compra en tienda o WhatsApp",
+        "Gran variedad y stock secado al horno listo en Ate"
+      ],
+      "ctaLabel": "Reclamar Promo y Regalo",
+      "ctaNote": "Hasta agotar stock",
+      "whatsappMessage": "Hola Maderera Freddy, quiero aprovechar la campaña de fin de año con precios especiales y reclamar mi regalo.",
+      "active": true,
+      "createdAt": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "hours": {
+    "weekdays": "Lunes a Viernes: 8:00 AM – 6:00 PM",
+    "saturday": "Sábado: 8:00 AM – 4:00 PM"
+  },
+  "species": [
+    {
+      "id": "cachimbo",
+      "name": "Cachimbo",
+      "scientificName": "Cariniana domesticata",
+      "featured": true,
+      "category": "Carpintería y Muebles",
+      "hardness": "Media-Alta",
+      "finish": "Cepillado liso / listonería",
+      "toneHex": "#A66A43",
+      "grainHex": "#6E3F23",
+      "summary": "Trabajable, estable y rendidora. Es la elección habitual en carpinterías para puertas, marcos, muebles y acabados interiores.",
+      "idealFor": [
+        "Carpintería general",
+        "Puertas y marcos",
+        "Muebles y closets",
+        "Listonería"
+      ],
+      "availableFormats": [
+        "1\" × 4\"",
+        "1\" × 6\"",
+        "1.5\" × 8\"",
+        "2\" × 4\"",
+        "2\" × 6\""
+      ],
+      "stockStatus": "Stock Permanente"
+    },
+    {
+      "id": "huayruro",
+      "name": "Huayruro",
+      "scientificName": "Ormosia coccinea",
+      "featured": true,
+      "category": "Alta Resistencia",
+      "hardness": "Alta",
+      "finish": "Cepillado fino / veta marcada",
+      "toneHex": "#8B3A26",
+      "grainHex": "#4E1D12",
+      "summary": "Madera dura de tono rojizo y veta marcada. Responde con firmeza en exteriores, escaleras, pérgolas y estructuras vistas.",
+      "idealFor": [
+        "Pérgolas y techos",
+        "Escaleras y pasos",
+        "Carrocerías",
+        "Muebles rústicos"
+      ],
+      "availableFormats": [
+        "1\" × 6\"",
+        "2\" × 4\"",
+        "2\" × 6\"",
+        "3\" × 3\"",
+        "4\" × 4\""
+      ],
+      "stockStatus": "Stock Permanente"
+    },
+    {
+      "id": "tornillo",
+      "name": "Tornillo",
+      "scientificName": "Cedrelinga cateniformis",
+      "featured": true,
+      "category": "Estructuras y Techos",
+      "hardness": "Media-Alta",
+      "finish": "Aserrado / cepillado estructural",
+      "toneHex": "#B57B45",
+      "grainHex": "#7A4C24",
+      "summary": "Referente en construcción y carpintería en Lima. Mantiene estabilidad dimensional en vigas, techos, marcos y mobiliario durable.",
+      "idealFor": [
+        "Vigas y tijerales",
+        "Techos sol y sombra",
+        "Puertas y ventanas",
+        "Muebles"
+      ],
+      "availableFormats": [
+        "1\" × 8\"",
+        "2\" × 4\"",
+        "2\" × 6\"",
+        "2\" × 8\"",
+        "3\" × 6\""
+      ],
+      "stockStatus": "Stock Permanente"
+    },
+    {
+      "id": "copaiba",
+      "name": "Copaiba",
+      "scientificName": "Copaifera paupera",
+      "featured": false,
+      "category": "Carpintería y Muebles",
+      "hardness": "Media",
+      "finish": "Cepillado suave / veta recta",
+      "toneHex": "#9C5B38",
+      "grainHex": "#62331C",
+      "summary": "Grano uniforme y tono cálido rojizo. Se cepilla, lija y barniza con facilidad en carpintería de obra, machihembrados y muebles.",
+      "idealFor": [
+        "Machihembrado",
+        "Zócalos y molduras",
+        "Muebles de interior",
+        "Revestimientos"
+      ],
+      "availableFormats": [
+        "1\" × 4\"",
+        "1\" × 6\"",
+        "1\" × 8\"",
+        "2\" × 4\""
+      ],
+      "stockStatus": "Stock Disponible"
+    },
+    {
+      "id": "shihuahuaco",
+      "name": "Shihuahuaco",
+      "scientificName": "Dipteryx micrantha",
+      "featured": false,
+      "category": "Alta Resistencia",
+      "hardness": "Muy Alta",
+      "finish": "Cepillado de alta densidad",
+      "toneHex": "#6E4229",
+      "grainHex": "#3C2113",
+      "summary": "Una de las maderas más densas del Perú. Soporta intemperie severa, alto tránsito y cargas estructurales exigentes.",
+      "idealFor": [
+        "Columnas de pérgolas",
+        "Decks y pisos exteriores",
+        "Vigas madre",
+        "Trabajo pesado"
+      ],
+      "availableFormats": [
+        "2\" × 6\"",
+        "3\" × 3\"",
+        "4\" × 4\"",
+        "4\" × 6\""
+      ],
+      "stockStatus": "Stock Disponible"
+    },
+    {
+      "id": "capirona",
+      "name": "Capirona",
+      "scientificName": "Calycophyllum spruceanum",
+      "featured": false,
+      "category": "Estructuras y Techos",
+      "hardness": "Alta",
+      "finish": "Cepillado pulido / tono crema-dorado",
+      "toneHex": "#C79A63",
+      "grainHex": "#8C6538",
+      "summary": "Madera clara, firme y de grano parejo. Funciona con precisión en listonería moderna, techos sol y sombra y carpintería fina.",
+      "idealFor": [
+        "Listones sol y sombra",
+        "Pérgolas claras",
+        "Carpintería moderna",
+        "Pisos"
+      ],
+      "availableFormats": [
+        "1\" × 3\"",
+        "1\" × 4\"",
+        "2\" × 4\"",
+        "2\" × 6\""
+      ],
+      "stockStatus": "Stock Disponible"
+    },
+    {
+      "id": "pashaco",
+      "name": "Pashaco",
+      "scientificName": "Schizolobium amazonicum",
+      "featured": false,
+      "category": "Carpintería y Muebles",
+      "hardness": "Media",
+      "finish": "Aserrado / cepillado liviano",
+      "toneHex": "#C9A67A",
+      "grainHex": "#96744C",
+      "summary": "Liviana, clara y económica. Rinde en embalajes, cajonería, parihuelas, bastidores y carpintería ligera.",
+      "idealFor": [
+        "Embalajes y cajas",
+        "Parihuelas",
+        "Bastidores",
+        "Carpintería ligera"
+      ],
+      "availableFormats": [
+        "1\" × 4\"",
+        "1\" × 6\"",
+        "2\" × 2\"",
+        "2\" × 4\""
+      ],
+      "stockStatus": "A Pedido / Lote"
+    },
+    {
+      "id": "mohena",
+      "name": "Mohena",
+      "scientificName": "Aniba amazonica",
+      "featured": false,
+      "category": "Carpintería y Muebles",
+      "hardness": "Media",
+      "finish": "Cepillado fino / fácil barnizado",
+      "toneHex": "#B88B4A",
+      "grainHex": "#7A5826",
+      "summary": "Dócil al corte, aromática y de acabado uniforme. Cumple con solvencia en muebles a medida, puertas interiores y molduras.",
+      "idealFor": [
+        "Muebles a medida",
+        "Puertas interiores",
+        "Tallado y molduras",
+        "Estanterías"
+      ],
+      "availableFormats": [
+        "1\" × 6\"",
+        "1\" × 8\"",
+        "1.5\" × 8\"",
+        "2\" × 4\""
+      ],
+      "stockStatus": "A Pedido / Lote"
+    },
+    {
+      "id": "paujil",
+      "name": "PAUJIL",
+      "scientificName": "",
+      "featured": false,
+      "category": "Estructuras y Techos",
+      "hardness": "Media-Alta",
+      "finish": "Cepillado / secado al horno",
+      "toneHex": "#A66A43",
+      "grainHex": "#6E3F23",
+      "summary": "",
+      "idealFor": [],
+      "availableFormats": [
+        "1\" × 4\"",
+        "1\" × 6\"",
+        "2\" × 4\""
+      ],
+      "stockStatus": "Stock Permanente"
+    },
+    {
+      "id": "marupa",
+      "name": "MARUPA",
+      "scientificName": "",
+      "featured": false,
+      "category": "Carpintería y Muebles",
+      "hardness": "Media-Alta",
+      "finish": "Cepillado / secado al horno",
+      "toneHex": "#A66A43",
+      "grainHex": "#6E3F23",
+      "summary": "",
+      "idealFor": [],
+      "availableFormats": [
+        "1\" × 4\"",
+        "1\" × 6\"",
+        "2\" × 4\""
+      ],
+      "stockStatus": "Stock Permanente"
+    },
+    {
+      "id": "roble",
+      "name": "ROBLE",
+      "scientificName": "",
+      "featured": false,
+      "category": "Estructuras y Techos",
+      "hardness": "Media-Alta",
+      "finish": "Cepillado / secado al horno",
+      "toneHex": "#A66A43",
+      "grainHex": "#6E3F23",
+      "summary": "",
+      "idealFor": [],
+      "availableFormats": [
+        "1\" × 4\"",
+        "1\" × 6\"",
+        "2\" × 4\""
+      ],
+      "stockStatus": "Stock Disponible"
+    }
+  ]
 }

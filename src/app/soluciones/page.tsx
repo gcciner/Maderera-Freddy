@@ -21,10 +21,9 @@ export default function SolucionesPage() {
             Soluciones en Madera Procesada
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-warm sm:text-base">
-            No pierdas tiempo habilitando madera desde cero. En{" "}
-            <strong className="text-bone">Maderera Freddy</strong> te vendemos
-            la madera ya procesada y seleccionada según el tipo de trabajo que
-            vas a realizar.
+            En <strong className="text-bone">Maderera Freddy</strong> llevas la
+            madera secada al horno, cepillada y seleccionada según el uso de tu
+            obra o taller.
           </p>
         </div>
       </section>

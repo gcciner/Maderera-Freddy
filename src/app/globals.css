@@ -105,6 +105,17 @@ body {
   background: var(--accent-timber);
 }
 
+@keyframes flyInUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
 @keyframes flyInUpLeft {
   0% {
     opacity: 0;
@@ -117,7 +128,13 @@ body {
 }
 
 .animate-fly-in {
-  animation: flyInUpLeft 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: flyInUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (min-width: 640px) {
+  .animate-fly-in {
+    animation: flyInUpLeft 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
 }
 
 /* Responsive directional photo masks for Hero & Campaign Banners */

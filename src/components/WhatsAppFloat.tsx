@@ -12,7 +12,7 @@ export function WhatsAppFloat() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Cotizar por WhatsApp"
-      className="group fixed bottom-5 right-5 z-50 flex items-center gap-2.5 rounded-full border border-[#25D366]/40 bg-walnut-950/95 py-2.5 pl-3 pr-4 shadow-2xl shadow-black/70 backdrop-blur-md transition-all hover:scale-[1.03] hover:border-[#25D366] hover:bg-walnut-900"
+      className="group fixed bottom-4 right-4 z-50 flex items-center gap-2.5 rounded-full border border-[#25D366]/40 bg-walnut-950/95 p-2 shadow-2xl shadow-black/70 backdrop-blur-md transition-all hover:scale-[1.03] hover:border-[#25D366] hover:bg-walnut-900 sm:bottom-5 sm:right-5 sm:py-2.5 sm:pl-3 sm:pr-4"
     >
       <span className="relative flex h-9 w-9 items-center justify-center rounded-full bg-[#25D366] text-[#0e0b09]">
         <MessageCircle className="h-5 w-5 fill-current" />

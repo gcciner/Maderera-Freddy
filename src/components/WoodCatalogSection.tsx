@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Ruler } from "lucide-react";
 import {
-  WOOD_SPECIES,
   WoodCategory,
   buildWhatsAppUrl,
 } from "@/data/site";
@@ -27,7 +26,7 @@ export function WoodCatalogSection({ compact = false }: WoodCatalogSectionProps)
   const [selectedCategory, setSelectedCategory] =
     useState<WoodCategory>("Todas");
 
-  const filtered = WOOD_SPECIES.filter((w) =>
+  const filtered = media.species.filter((w) =>
     selectedCategory === "Todas" ? true : w.category === selectedCategory
   );
 
@@ -46,11 +45,10 @@ export function WoodCatalogSection({ compact = false }: WoodCatalogSectionProps)
               Madera lista para llevar a tu taller u obra
             </h2>
             <p className="mt-2.5 text-sm leading-relaxed text-stone-warm sm:mt-3 sm:text-base">
-              Trabajamos especies peruanas seleccionadas —como{" "}
-              <strong className="text-bone">Cachimbo</strong> y{" "}
-              <strong className="text-bone">Huayruro</strong>— ya aserradas y
-              cepilladas, listas para venta directa a carpinterías y clientes
-              particulares en Ate, Lima.
+              Especies peruanas secadas al horno, aserradas y cepilladas.{" "}
+              <strong className="text-bone">Cachimbo</strong>,{" "}
+              <strong className="text-bone">Huayruro</strong> y más en stock
+              permanente para venta directa en Ate.
             </p>
           </div>
 
@@ -167,7 +165,7 @@ export function WoodCatalogSection({ compact = false }: WoodCatalogSectionProps)
               href="/maderas"
               className="inline-flex items-center gap-2 rounded-sm border border-timber/50 bg-walnut-900 px-6 py-3 text-xs font-bold uppercase tracking-widest text-timber-light transition-all hover:bg-timber hover:text-obsidian"
             >
-              Ver catálogo completo ({WOOD_SPECIES.length} especies)
+              Ver catálogo completo ({media.species.length} especies)
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>

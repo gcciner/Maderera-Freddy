@@ -6,7 +6,7 @@ import { Moon, Sun } from "lucide-react";
 const STORAGE_KEY = "maderera-freddy-theme";
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const [theme, setTheme] = useState<"dark" | "light">("light");
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -40,15 +40,15 @@ export function ThemeToggle() {
       title={theme === "dark" ? "Modo claro" : "Modo oscuro"}
       className="inline-flex h-9 items-center gap-1.5 rounded-sm border border-walnut-700 bg-walnut-900 px-2.5 text-xs font-medium text-stone-warm transition-colors hover:border-timber/60 hover:text-bone"
     >
-      {mounted && theme === "light" ? (
-        <>
-          <Moon className="h-4 w-4 text-timber" />
-          <span className="hidden xl:inline">Oscuro</span>
-        </>
-      ) : (
+      {mounted && theme === "dark" ? (
         <>
           <Sun className="h-4 w-4 text-timber" />
           <span className="hidden xl:inline">Claro</span>
+        </>
+      ) : (
+        <>
+          <Moon className="h-4 w-4 text-timber" />
+          <span className="hidden xl:inline">Oscuro</span>
         </>
       )}
     </button>
